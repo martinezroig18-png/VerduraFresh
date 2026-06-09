@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VerduraFresh - Orgánicos y Frescos</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" type="image/x-icon" href="icono.jpg" />
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <div class="logo">
+          <h1>VerduraFresh</h1>
+        </div>
+        <div class="nav-links">
+          <button id="cart-btn" class="cart-btn">
+            🛒 Carrito (<span id="cart-count">0</span>)
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h2>Lo más fresco del campo a tu mesa</h2>
+        <p>Productos orgánicos seleccionados con cariño</p>
+      </div>
+    </section>
+
+    <main class="container">
+      <div class="filters">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Buscar productos..."
+        />
+      </div>
+
+      <div class="products-grid" id="products-grid"></div>
+    </main>
+
+    <!-- Modal Producto -->
+    <div id="product-modal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <div class="modal-body" id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Carrito Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+      <div class="cart-header">
+        <h3>Tu Carrito</h3>
+        <span id="close-cart" class="close">&times;</span>
+      </div>
+      <div id="cart-items"></div>
+      <div class="cart-total">
+        <strong>Total: $<span id="cart-total">0</span></strong>
+      </div>
+      <button id="checkout-btn" class="checkout-btn">Finalizar Compra</button>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
